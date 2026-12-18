@@ -1,0 +1,4 @@
+# Python packages used by the starter skills.
+# System tools (install separately, see README): ffmpeg
+openai-whisper
+yt-dlp  # optional: YouTube input for video-analysis
